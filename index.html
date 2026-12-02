@@ -1,129 +1,402 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neeraj New Year 2027 - अपने दोस्तों और परिवार को नाम के साथ सुंदर नए साल की शुभकामनाएं WhatsApp पर भेजें।">
+  <meta name="theme-color" content="#32134f">
+  <title>Happy New Year 2027 | Neeraj Kumar</title>
 
-<title>Happy New Year 2027 - Neeraj</title>
+  <!-- Google AdSense -->
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3019064938141552"
+    crossorigin="anonymous"></script>
 
-<!-- Google AdSense Code -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3019064938141552"
-crossorigin="anonymous"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-<style>
-*{box-sizing:border-box}
-body{
-margin:0;text-align:center;color:white;
-font-family:Arial,sans-serif;min-height:100vh;
-background:linear-gradient(135deg,#100020,#501078,#100020);
-}
-main{padding:35px 18px;max-width:520px;margin:auto}
-h1{color:#ffdf70;font-size:36px}
-.card{
-background:#ffffff18;border:1px solid #ffffff55;
-border-radius:22px;padding:25px 18px;margin-top:25px
-}
-input{
-width:100%;padding:15px;border-radius:12px;
-border:0;font-size:17px;margin:15px 0
-}
-button{
-background:#ffcf45;color:#351500;border:0;
-padding:14px 20px;border-radius:12px;
-font-weight:bold;font-size:16px;margin:8px
-}
-#result{display:none;line-height:1.8}
-#result h2{color:#ffe27c;font-size:28px}
-footer{margin-top:35px;color:#ffe4a3}
-.ad-space{
-margin:25px auto;padding:15px;
-background:#ffffff12;border-radius:12px;
-min-height:80px;color:#ffe4a3;
-}
-</style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, "Noto Sans Devanagari", sans-serif;
+      background: #160a27;
+      color: white;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #32134f;
+      padding: 18px 12px;
+      text-align: center;
+      border-bottom: 1px solid #70458d;
+    }
+
+    header h1 {
+      color: #ffd85c;
+      font-size: 25px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 17px;
+      padding: 13px 5px;
+      background: #241039;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: #ffd85c; }
+
+    .hero {
+      text-align: center;
+      padding: 55px 18px;
+      background: linear-gradient(140deg, #63258a, #32134f, #190d2e);
+    }
+
+    .hero h2 {
+      color: #ffdb63;
+      font-size: clamp(28px, 7vw, 45px);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin: 12px auto;
+      max-width: 600px;
+    }
+
+    .emoji {
+      font-size: 50px;
+      margin: 20px;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 850px;
+      margin: 28px auto;
+    }
+
+    .card {
+      background: #321d49;
+      border: 1px solid #70458d;
+      border-radius: 18px;
+      padding: 23px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 25px #0003;
+    }
+
+    h2.section-title {
+      text-align: center;
+      color: #ffdb63;
+      margin-bottom: 20px;
+      font-size: 25px;
+    }
+
+    input {
+      width: 100%;
+      padding: 15px;
+      border: 2px solid #d7b6ff;
+      border-radius: 10px;
+      font-size: 17px;
+      margin: 12px 0;
+      background: white;
+      color: #222;
+    }
+
+    button {
+      border: none;
+      border-radius: 10px;
+      padding: 13px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin: 7px 3px;
+    }
+
+    .yellow {
+      background: #ffd447;
+      color: #32134f;
+    }
+
+    .green {
+      background: #20c66b;
+      color: white;
+    }
+
+    .wish-result {
+      display: none;
+      margin-top: 18px;
+      padding: 20px;
+      border-radius: 13px;
+      background: #51266c;
+      text-align: center;
+    }
+
+    .wish-card {
+      background: #49265f;
+      padding: 20px;
+      border-radius: 13px;
+      margin: 15px 0;
+      border: 1px solid #80529a;
+    }
+
+    .wish-card h3 {
+      color: #ffdc67;
+      margin-bottom: 8px;
+    }
+
+    .ad-space {
+      min-height: 130px;
+      border-radius: 15px;
+      background: #49265f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: #f8d78b;
+      margin: 25px 0;
+    }
+
+    .info p { margin: 10px 0; }
+
+    footer {
+      background: #10081d;
+      text-align: center;
+      padding: 25px 12px;
+      color: #eee;
+    }
+
+    footer a {
+      color: #ffd85c;
+      margin: 7px;
+      display: inline-block;
+    }
+
+    .small {
+      font-size: 13px;
+      color: #d5c4df;
+    }
+
+    @media(max-width: 480px) {
+      .card { padding: 17px; }
+      nav { gap: 12px; }
+      .hero { padding: 42px 12px; }
+    }
+  </style>
 </head>
 
 <body>
-<main>
 
-<div style="font-size:55px">🎆🎉✨</div>
+<header>
+  <h1>🎉 Neeraj New Year 2027 🎉</h1>
+  <p>खुशियाँ बाँटें, प्यार बाँटें ❤️</p>
+</header>
 
-<h1>HAPPY NEW YEAR 2027</h1>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#create">नाम लिखें</a>
+  <a href="#wishes">Wishes</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#privacy">Privacy</a>
+</nav>
 
-<p>एक नई शुरुआत, नई खुशियाँ और नए सपने ❤️</p>
+<section class="hero" id="home">
+  <h2>Happy New Year 2027</h2>
+  <p>आपका नया साल खुशियों, सफलता और प्यार से भरा रहे।</p>
+  <div class="emoji">🥳 🎊 🎉</div>
+  <p>अपने दोस्तों और परिवार को नए साल की शुभकामनाएँ भेजें!</p>
+  <a href="#create">
+    <button class="yellow">अपनी शुभकामना बनाएँ</button>
+  </a>
+</section>
 
-<div class="ad-space">
-Advertisement
-</div>
+<main class="container">
 
-<div class="card">
+  <section class="card" id="create">
+    <h2 class="section-title">🎁 नाम से शुभकामना बनाएँ</h2>
+    <p>नीचे अपने दोस्त का नाम लिखें:</p>
 
-<h2>अपना नाम लिखें</h2>
+    <input id="friendName" type="text"
+      maxlength="40" placeholder="यहाँ नाम लिखें...">
 
-<input id="name" placeholder="अपना नाम लिखें">
+    <button class="yellow" onclick="makeWish()">
+      शुभकामना बनाएँ
+    </button>
 
-<button onclick="showWish()">शुभकामना देखें 🎁</button>
+    <div class="wish-result" id="result">
+      <h2 style="color:#ffdc67">Happy New Year 2027 🎉</h2>
+      <h2 id="showName"></h2>
+      <p id="showMessage"></p>
+      <div class="emoji">🥳 🎊 ❤️</div>
+      <button class="green" onclick="shareWish()">
+        WhatsApp पर शेयर करें
+      </button>
+    </div>
+  </section>
 
-<div id="result">
+  <section class="ad-space">
+    <p>Advertisement<br>
+    <span class="small">Google AdSense विज्ञापन की जगह</span></p>
+  </section>
 
-<h2 id="heading"></h2>
+  <section id="wishes" class="card">
+    <h2 class="section-title">✨ New Year Wishes 2027 ✨</h2>
 
-<p>आपका नया साल खुशियों और सफलता से भरा रहे।</p>
+    <div class="wish-card">
+      <h3>1. खुशियों भरा नया साल</h3>
+      <p>आपका हर दिन खुशियों से भरा हो और हर सपना पूरा हो। नया साल मुबारक! ❤️</p>
+      <button class="green" onclick="shareText(0)">WhatsApp Share</button>
+    </div>
 
-<div style="font-size:55px">🥳🎊🎉</div>
+    <div class="wish-card">
+      <h3>2. सफलता की नई शुरुआत</h3>
+      <p>नया साल आपके जीवन में तरक्की, सफलता और नए अवसर लेकर आए।</p>
+      <button class="green" onclick="shareText(1)">WhatsApp Share</button>
+    </div>
 
-<p>आपको और आपके परिवार को Happy New Year 2027!</p>
+    <div class="wish-card">
+      <h3>3. दोस्ती के नाम</h3>
+      <p>हमारी दोस्ती हमेशा बनी रहे। आपके जीवन में खुशियाँ ही खुशियाँ हों।</p>
+      <button class="green" onclick="shareText(2)">WhatsApp Share</button>
+    </div>
 
-<div class="ad-space">Advertisement</div>
+    <div class="wish-card">
+      <h3>4. परिवार के लिए</h3>
+      <p>आपके परिवार में प्यार, शांति, स्वास्थ्य और खुशहाली बनी रहे।</p>
+      <button class="green" onclick="shareText(3)">WhatsApp Share</button>
+    </div>
 
-<button onclick="shareWish()">WhatsApp पर शेयर करें</button>
+    <div class="wish-card">
+      <h3>5. नई उम्मीदें</h3>
+      <p>हर सुबह नई उम्मीद और हर शाम नई खुशी लेकर आए। Happy New Year!</p>
+      <button class="green" onclick="shareText(4)">WhatsApp Share</button>
+    </div>
 
-</div>
-</div>
+    <div class="wish-card">
+      <h3>6. दिल से शुभकामनाएँ</h3>
+      <p>आपका 2027 शानदार, यादगार और खुशियों से भरा रहे।</p>
+      <button class="green" onclick="shareText(5)">WhatsApp Share</button>
+    </div>
+  </section>
 
-<footer>
-Made with ❤️ by <b>Neeraj</b>
-</footer>
+  <section class="ad-space">
+    <p>Advertisement<br>
+    <span class="small">विज्ञापन की जगह</span></p>
+  </section>
+
+  <section class="card info" id="about">
+    <h2 class="section-title">ℹ️ About Us</h2>
+    <p>Welcome to Neeraj New Year 2027!</p>
+    <p>यह वेबसाइट दोस्तों और परिवार के साथ नए साल की खुशियाँ बाँटने के लिए बनाई गई है। यहाँ आप अपने नाम से शुभकामनाएँ बना सकते हैं और WhatsApp पर शेयर कर सकते हैं।</p>
+    <p>Made with ❤️ by Neeraj Kumar</p>
+  </section>
+
+  <section class="card info" id="contact">
+    <h2 class="section-title">📞 Contact Us</h2>
+    <p>वेबसाइट से जुड़ी किसी जानकारी या सुझाव के लिए संपर्क करें।</p>
+    <p>Website Owner: Neeraj Kumar</p>
+    <p>संपर्क ईमेल: अपना ईमेल पता यहाँ जोड़ें।</p>
+  </section>
+
+  <section class="card info" id="privacy">
+    <h2 class="section-title">🔒 Privacy Policy</h2>
+    <p>हम अपने विज़िटर की गोपनीयता का सम्मान करते हैं।</p>
+    <p>1. नाम लिखने की सुविधा आपके ब्राउज़र में ही काम करती है। वेबसाइट नाम को अपने सर्वर पर सेव नहीं करती।</p>
+    <p>2. WhatsApp शेयर करने पर आपके द्वारा चुना गया संदेश WhatsApp पर भेजा जा सकता है।</p>
+    <p>3. इस वेबसाइट पर Google AdSense विज्ञापन दिखाए जा सकते हैं। Google और उसके पार्टनर विज्ञापन दिखाने के लिए कुकीज़ या अन्य तकनीकों का उपयोग कर सकते हैं।</p>
+    <p>4. विज्ञापन और डेटा के बारे में अधिक जानकारी के लिए Google की विज्ञापन नीतियाँ देखें।</p>
+    <p><a style="color:#ffd85c" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Privacy Information</a></p>
+    <p>5. इस वेबसाइट का उपयोग करके आप इस Privacy Policy को पढ़ने और समझने की पुष्टि करते हैं।</p>
+  </section>
 
 </main>
 
+<footer>
+  <p>🎉 Happy New Year 2027 🎉</p>
+  <p>Made with ❤️ by Neeraj Kumar</p>
+  <p>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#privacy">Privacy Policy</a>
+  </p>
+  <p class="small">© 2027 Neeraj Kumar. All Rights Reserved.</p>
+</footer>
+
 <script>
-let params=new URLSearchParams(location.search);
+  const wishes = [
+    "आपका हर दिन खुशियों से भरा हो और हर सपना पूरा हो।",
+    "नया साल आपके जीवन में तरक्की, सफलता और नए अवसर लेकर आए।",
+    "हमारी दोस्ती हमेशा बनी रहे। आपके जीवन में खुशियाँ ही खुशियाँ हों।",
+    "आपके परिवार में प्यार, शांति, स्वास्थ्य और खुशहाली बनी रहे।",
+    "हर सुबह नई उम्मीद और हर शाम नई खुशी लेकर आए।",
+    "आपका 2027 शानदार, यादगार और खुशियों से भरा रहे।"
+  ];
 
-if(params.get("to")){
-document.getElementById("name").value=params.get("to");
-}
+  let currentName = "";
+  let currentMessage = "";
 
-function showWish(){
-let n=document.getElementById("name").value.trim();
+  function makeWish() {
+    const name = document.getElementById("friendName").value.trim();
 
-if(!n){
-alert("पहले अपना नाम लिखें");
-return;
-}
+    if (!name) {
+      alert("कृपया पहले नाम लिखें!");
+      return;
+    }
 
-document.getElementById("heading").innerText=
-"Happy New Year "+n+" 🎉";
+    currentName = name;
+    currentMessage =
+      "प्रिय " + name + " जी, आपको और आपके परिवार को नया साल 2027 मुबारक हो! " +
+      "आपका जीवन खुशियों और सफलता से भरा रहे। ❤️";
 
-document.getElementById("result").style.display="block";
-}
+    document.getElementById("showName").textContent =
+      "प्रिय " + name + " जी 🎊";
 
-function shareWish(){
-let n=document.getElementById("name").value.trim();
+    document.getElementById("showMessage").textContent =
+      currentMessage;
 
-if(!n)return;
+    document.getElementById("result").style.display = "block";
+  }
 
-let url=location.origin+location.pathname+
-"?to="+encodeURIComponent(n);
+  function shareWish() {
+    if (!currentName) {
+      alert("पहले शुभकामना बनाएँ!");
+      return;
+    }
 
-let msg="🎉 Happy New Year 2027 "+n+
-" ❤️\n"+url+"\nCreated by Neeraj";
+    const text =
+      "🎉 Happy New Year 2027 🎉\n\n" +
+      currentMessage +
+      "\n\nअपनी शुभकामना यहाँ बनाएँ:\n" +
+      "https://a28768772-collab.github.io/\n\n" +
+      "Made with ❤️ by Neeraj Kumar";
 
-window.open(
-"https://wa.me/?text="+encodeURIComponent(msg),
-"_blank"
-);
-}
+    window.open(
+      "https://wa.me/?text=" + encodeURIComponent(text),
+      "_blank"
+    );
+  }
+
+  function shareText(index) {
+    const text =
+      "🎉 Happy New Year 2027 🎉\n\n" +
+      wishes[index] +
+      "\n\nअपनी शुभकामना बनाएँ:\n" +
+      "https://a28768772-collab.github.io/\n\n" +
+      "Made with ❤️ by Neeraj Kumar";
+
+    window.open(
+      "https://wa.me/?text=" + encodeURIComponent(text),
+      "_blank"
+    );
+  }
 </script>
 
 </body>
